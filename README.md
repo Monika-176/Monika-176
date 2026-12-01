@@ -8,7 +8,7 @@
 <h1 align="center">Hi there, I'm Monika 👋</h1>
 
 <h3 align="center">
-Full Stack Developer | Java & DSA | AI Enthusiast
+B.Tech IT Student | Full Stack Developer | AI Enthusiast
 </h3>
 
 <p align="center">
